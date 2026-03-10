@@ -1,0 +1,11 @@
+{
+  "domain": {"Lx": 50.0, "Ly": 50.0, "Nx": 256, "Ny": 256},
+  "time": {"T": 10.0, "save_every": 100},
+  "ic": {"seed": 1234, "noise_mag": 1e-2},
+  "beads": {"type": "pol", "rbm": 0.3, "x0": 12.5, "y0": 25.0, "sigma": 15.0},
+  "params": {
+    "lam_psi": 1.0, "D_psi": 1, "v0": 10.0,
+    "lam_p": 1.0, "D_p": 1, "gamma": 1.0,
+    "alpha": 0.5, "rq": 0.1, "mu": 1.0, "poisson_iters": 100
+  }
+}
